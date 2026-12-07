@@ -59,6 +59,16 @@ Building **[ApnaTown](https://github.com/ApnaTown)**, an independent initiative 
 
 </div>
 
+## LeetCode Activity
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Harsh__Code/">
+  <img src="https://leetcard.jacoblin.cool/Harsh__Code?theme=dark&font=Baloo_2&ext=heatmap" alt="LeetCode stats and 52-week submission heatmap" />
+</a>
+
+</div>
+
 ## Contribution Snake
 
 <div align="center">
