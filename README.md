@@ -9,7 +9,6 @@
 <p>
 <a href="https://www.linkedin.com/in/harsh-jain-51571a31a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/harshjain5305-hash"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="mailto:harshjain5305@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
@@ -38,7 +37,7 @@ I'm a **First-Year MCA student at Indira College of Engineering & Management, Pu
 | [**ApnaTown**](https://apnatownn.lovable.app/) | Hyperlocal digital platform concept for discovering local services, shops, and community information, with an AI assistant. |
 | [**ScamProof**](https://scam-proof.vercel.app/) | AI-powered scam assessment experience for evaluating suspicious content and potentially manipulative conversations. |
 | [**Shree Foodies – Digital Menu**](https://clientshreefoodies.vercel.app/) | Mobile-first QR digital menu built for a local food business, with English and Marathi transliteration support. |
-| [**SplitMate**](https://github.com/harshjain5305-hash) | Bill-splitting application built for the Techfest IIT Bombay ZeroCode challenge. |
+| **SplitMate** | Bill-splitting application built for the Techfest IIT Bombay ZeroCode challenge. |
 | [**Muktainagar Daily**](https://muktainagar-daily.lovable.app/) | Hyperlocal business directory designed to help people discover nearby businesses and services. |
 
 ## Community
