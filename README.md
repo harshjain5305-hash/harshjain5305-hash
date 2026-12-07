@@ -48,6 +48,30 @@ Building **[ApnaTown](https://github.com/ApnaTown)**, an independent initiative 
 - **Live platform:** [apnatownn.lovable.app](https://apnatownn.lovable.app/)
 - ApnaTown's repositories and development are maintained separately under the organization.
 
+## Education
+
+- **Master of Computer Applications (MCA)** — [Indira College of Engineering and Management, Pune](https://www.indiraicem.ac.in/) · September 2026 – September 2028
+- **Bachelor of Computer Applications (BCA)** — North Maharashtra University · September 2023 – April 2026
+
+## Experience
+
+**Freelance Full-Stack Developer** · [SR Brothersss](https://clientshreefoodies.vercel.app/)  
+*December 2026 – Present · Muktainagar, Maharashtra, India*
+
+- Developed a QR-based digital menu system for a local cafe, replacing printed menus.
+- Built a responsive, mobile-first menu accessible through QR codes.
+- Developed an owner-managed admin panel for menu items, prices, and availability.
+- Integrated Supabase for database management and backend functionality.
+- Deployed using Cloudflare and Supabase free-tier resources.
+
+## Certifications & Training
+
+- Programming Fundamentals in Java
+- Programming Fundamentals in Python
+- AWS Educate: Getting Started with Storage — Training Badge
+- AWS Cloud Practitioner Essentials
+- Vibe Forge Hackathon 2026 — Certificate of Participation
+
 ## GitHub Activity
 
 <div align="center">
