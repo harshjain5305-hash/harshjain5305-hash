@@ -34,7 +34,7 @@ I'm a **First-Year MCA student at Indira College of Engineering & Management, Pu
 
 | Project | What it does |
 |---|---|
-| [**ApnaTown**](https://apnatownn.lovable.app/) | Hyperlocal digital platform concept for discovering local services, shops, and community information, with an AI assistant. |
+| [**ApnaTown**](https://apnatown.vercel.app/) | Hyperlocal digital platform concept for discovering local services, shops, and community information, with an AI assistant. |
 | [**ScamProof**](https://scam-proof.vercel.app/) | AI-powered scam assessment experience for evaluating suspicious content and potentially manipulative conversations. |
 | [**Shree Foodies – Digital Menu**](https://clientshreefoodies.vercel.app/) | Mobile-first QR digital menu built for a local food business, with English and Marathi transliteration support. |
 | **SplitMate** | Bill-splitting application built for the Techfest IIT Bombay ZeroCode challenge. |
@@ -45,7 +45,7 @@ I'm a **First-Year MCA student at Indira College of Engineering & Management, Pu
 Building **[ApnaTown](https://github.com/ApnaTown)**, an independent initiative focused on digital solutions for local communities, hyperlocal discovery, and AI-powered assistance.
 
 - **GitHub organization:** [ApnaTown](https://github.com/ApnaTown)
-- **Live platform:** [apnatownn.lovable.app](https://apnatownn.lovable.app/)
+- **Live platform:** [apnatown.vercel.app](https://apnatown.vercel.app/)
 - ApnaTown's repositories and development are maintained separately under the organization.
 
 ## Education
