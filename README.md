@@ -76,8 +76,7 @@ Building **[ApnaTown](https://github.com/ApnaTown)**, an independent initiative 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=harshjain5305-hash&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshjain5305-hash&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+
 
 <img src="https://streak-stats.demolab.com?user=harshjain5305-hash&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
