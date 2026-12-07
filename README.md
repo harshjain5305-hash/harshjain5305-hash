@@ -1,16 +1,77 @@
-## Hi there 👋
+<!-- Profile README for harshjain5305-hash -->
 
-<!--
-**harshjain5305-hash/harshjain5305-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:123B63,100:00B4D8&height=220&section=header&text=Harsh%20Jain&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Full-Stack%20Developer%20in%20Progress&descAlignY=58&descSize=18" width="100%" alt="Harsh Jain profile banner" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/harshjain5305-hash"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=First-Year+MCA+Student;Building+Full-Stack+Web+Applications;Exploring+AI+%26+Practical+Automation;Learning+by+Building+Real+Projects" alt="Typing introduction" /></a>
+
+<p>
+<a href="https://www.linkedin.com/in/harsh-jain-51571a31a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/harshjain5305-hash"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="mailto:harshjain5305@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+</div>
+
+---
+
+## About
+
+I'm a **First-Year MCA student at Indira College of Engineering & Management, Pune**, working toward becoming an **AI Full-Stack Developer**.
+
+- Building responsive web applications and practical digital products.
+- Learning the MERN stack, strengthening Java and data structures fundamentals.
+- Exploring how AI can solve focused, real-world problems.
+- Interested in full-stack development, AI integration, and collaborative projects.
+
+## Tech Stack
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,java,python,git,github,vscode&perline=6" alt="Technologies and tools" />
+</p>
+
+## Featured Projects
+
+| Project | What it does |
+|---|---|
+| [**ApnaTown**](https://apnatownn.lovable.app/) | Hyperlocal digital platform concept for discovering local services, shops, and community information, with an AI assistant. |
+| [**ScamProof**](https://scam-proof.vercel.app/) | AI-powered scam assessment experience for evaluating suspicious content and potentially manipulative conversations. |
+| [**Shree Foodies – Digital Menu**](https://clientshreefoodies.vercel.app/) | Mobile-first QR digital menu built for a local food business, with English and Marathi transliteration support. |
+| [**SplitMate**](https://github.com/harshjain5305-hash) | Bill-splitting application built for the Techfest IIT Bombay ZeroCode challenge. |
+| [**Muktainagar Daily**](https://muktainagar-daily.lovable.app/) | Hyperlocal business directory designed to help people discover nearby businesses and services. |
+
+## Community
+
+### ApnaTown
+
+Contributing to **[ApnaTown](https://github.com/ApnaTown)** — a community-focused initiative exploring useful digital tools for local discovery and access to information.
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=harshjain5305-hash&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshjain5305-hash&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=harshjain5305-hash&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+## Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/harshjain5305-hash/harshjain5305-hash/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Build. Learn. Improve. Repeat.**
+
+<sub>Open to learning, collaboration, and meaningful projects.</sub>
+
+</div>
