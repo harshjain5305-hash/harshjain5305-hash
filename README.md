@@ -40,18 +40,20 @@ I'm a **First-Year MCA student at Indira College of Engineering & Management, Pu
 | **SplitMate** | Bill-splitting application built for the Techfest IIT Bombay ZeroCode challenge. |
 | [**Muktainagar Daily**](https://muktainagar-daily.lovable.app/) | Hyperlocal business directory designed to help people discover nearby businesses and services. |
 
-## Community
+## Founder & Creator — ApnaTown
 
-### ApnaTown
+Building **[ApnaTown](https://github.com/ApnaTown)**, an independent initiative focused on digital solutions for local communities, hyperlocal discovery, and AI-powered assistance.
 
-Contributing to **[ApnaTown](https://github.com/ApnaTown)** — a community-focused initiative exploring useful digital tools for local discovery and access to information.
+- **GitHub organization:** [ApnaTown](https://github.com/ApnaTown)
+- **Live platform:** [apnatownn.lovable.app](https://apnatownn.lovable.app/)
+- ApnaTown's repositories and development are maintained separately under the organization.
 
 ## GitHub Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=harshjain5305-hash&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshjain5305-hash&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+<img height="165" src="https://camo.githubusercontent.com/20e4e9b075bb0caf0238c22a80b174158c2ecb69316a22000e6006f1efc2854f/68747470733a2f2f6769746875622d726561646d652d73746174732e76657263656c2e6170702f6170693f757365cm5hbWU9aGFyc2hqYWluNTMwNS1oYXNo" alt="GitHub statistics" />
+<img height="165" src="https://camo.githubusercontent.com/ab5ae337f94ad515524f36b12ead648efc10c6175c1ba67659a87fe7f6dc8c40/68747470733a2f2f6769746875622d726561646d652d73746174732e76657263656c2e6170702f6170692f746f702d6c616e67732f3f757365cm5hbWU9aGFyc2hqYWluNTMwNS1oYXNoJmxheW91dD1jb21wYWN0JmhpZGVfYm9yZGVyPXRydWUmdGhlbWU9dG9reW9uaWdodA" alt="Most used languages" />
 
 <img src="https://streak-stats.demolab.com?user=harshjain5305-hash&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
