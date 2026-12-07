@@ -53,7 +53,7 @@ Building **[ApnaTown](https://github.com/ApnaTown)**, an independent initiative 
 <div align="center">
 
 <img height="165" src="https://camo.githubusercontent.com/20e4e9b075bb0caf0238c22a80b174158c2ecb69316a22000e6006f1efc2854f/68747470733a2f2f6769746875622d726561646d652d73746174732e76657263656c2e6170702f6170693f757365cm5hbWU9aGFyc2hqYWluNTMwNS1oYXNo" alt="GitHub statistics" />
-<img height="165" src="https://camo.githubusercontent.com/ab5ae337f94ad515524f36b12ead648efc10c6175c1ba67659a87fe7f6dc8c40/68747470733a2f2f6769746875622d726561646d652d73746174732e76657263656c2e6170702f6170692f746f702d6c616e67732f3f757365cm5hbWU9aGFyc2hqYWluNTMwNS1oYXNoJmxheW91dD1jb21wYWN0JmhpZGVfYm9yZGVyPXRydWUmdGhlbWU9dG9reW9uaWdodA" alt="Most used languages" />
+<imgheight="165" src="https://camo.githubusercontent.com/ab5ae337f94ad515524f36b12ead648efc10c6175c1ba67659a87fe7f6dc8c40/68747470733a2f2f6769746875622d726561646d652d73746174732e76657263656c2e6170702f6170692f746f702d6c616eZ3MvP3VzZXJuYW1lPWhhcnNoamFpbjUzMDUtaGFzaCZsYXlvdXQ9Y29tcGFjdCZo aWRlX2JvcmRlcj10cnVlJnRoZW1lPXRva3lvbmlnaHQ" alt="Most used languages" />
 
 <img src="https://streak-stats.demolab.com?user=harshjain5305-hash&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
