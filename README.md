@@ -63,7 +63,11 @@ Building **[ApnaTown](https://github.com/ApnaTown)**, an independent initiative 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/harshjain5305-hash/harshjain5305-hash/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harshjain5305-hash/harshjain5305-hash/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harshjain5305-hash/harshjain5305-hash/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/harshjain5305-hash/harshjain5305-hash/output/github-contribution-grid-snake.svg" width="880" alt="Animated GitHub contribution snake" />
+</picture>
 
 </div>
 
