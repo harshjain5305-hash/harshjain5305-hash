@@ -38,7 +38,7 @@ I'm a **First-Year MCA student at Indira College of Engineering & Management, Pu
 | [**ScamProof**](https://scam-proof.vercel.app/) | AI-powered scam assessment experience for evaluating suspicious content and potentially manipulative conversations. |
 | [**Shree Foodies – Digital Menu**](https://clientshreefoodies.vercel.app/) | Mobile-first QR digital menu built for a local food business, with English and Marathi transliteration support. |
 | **SplitMate** | Bill-splitting application built for the Techfest IIT Bombay ZeroCode challenge. |
-| [**Muktainagar Daily**](https://muktainagar-daily.lovable.app/) | Hyperlocal business directory designed to help people discover nearby businesses and services. |
+| [**ApnaTown**](https://apnatownn.lovable.app/) | Hyperlocal business directory designed to help people discover nearby businesses and services. |
 
 ## Founder & Creator — ApnaTown
 
