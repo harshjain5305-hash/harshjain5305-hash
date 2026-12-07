@@ -55,7 +55,7 @@ Building **[ApnaTown](https://github.com/ApnaTown)**, an independent initiative 
 
 ## Experience
 
-**Freelance Full-Stack Developer** · [SR Brothersss](https://clientshreefoodies.vercel.app/)  
+**Freelance Full-Stack Developer** · [SR Brothersss](https://www.linkedin.com/company/sr-brothersss/)  
 *December 2026 – Present · Muktainagar, Maharashtra, India*
 
 - Developed a QR-based digital menu system for a local cafe, replacing printed menus.
